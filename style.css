@@ -1,0 +1,143 @@
+/* ---------- GLOBAL PAGE STYLING ---------- */
+body {
+    background: #f2e9e4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------- CARD (DESKTOP) ---------- */
+.card {
+    display: flex;
+    width: 680px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    height: 350px;
+
+
+/* LEFT HALF — IMAGE */
+.card-image {
+    width: 50%;
+    height: 100%;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* RIGHT HALF — CONTENT */
+.card-content {
+    width: 50%;
+    padding: 30px 35px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;        /* ← centers left-right */
+    text-align: center;         /* ← centers text */
+    gap: 15px;
+}
+
+
+.category {
+    color: gray;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.description {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+/* PRICE ROW */
+.price-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #0b7a3b;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    margin-left: 10px;
+}
+
+/* BUTTON */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #0b7a3b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #095e2f;
+}
+
+/* ---------- MOBILE RESPONSIVE DESIGN ---------- */
+@media (max-width: 600px) {
+
+    .card {
+        flex-direction: column;
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .card-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-image img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .card-content {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .title {
+        font-size: 20px;
+    }
+
+    .price {
+        font-size: 22px;
+    }
+
+    .btn {
+        padding: 16px;
+        font-size: 18px;
+        border-radius: 10px;
+    }
+}
